@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact - Trabzonspor Fan Club</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="site-banner">
+  <h1>TRABZONSPOR FAN CLUB</h1>
+</header>
+<nav><div class='nav-wrap'><ul><li><a class="" href="index.html">Accueil</a></li>
+<li><a class="" href="joueurs.html">Joueurs</a></li>
+<li><a class="" href="histoire.html">Histoire</a></li>
+<li><a class="" href="palmares.html">Palmarès</a></li>
+<li><a class="" href="boutique.html">Boutique</a></li>
+<li><a class="active" href="contact.html">Contact</a></li></ul></div></nav>
+<main>
+
+<section class="card">
+  <h2 class="section-title">Contact</h2>
+  <p>Tu peux utiliser ce formulaire pour envoyer un message (site de supporters).</p>
+</section>
+
+<section class="card" style="margin-top:14px;">
+  <form>
+    <label for="nom">Nom</label>
+    <input type="text" id="nom" name="nom" placeholder="Ex : Mafuta" required>
+
+    <label for="email">Email</label>
+    <input type="email" id="email" name="email" placeholder="exemple@mail.com" required>
+
+    <label for="tel">Téléphone</label>
+    <input type="tel" id="tel" name="tel" placeholder="+32 ..." required>
+
+    <label for="sujet">Sujet</label>
+    <select id="sujet" name="sujet" required>
+      <option value="" selected disabled>Choisis un sujet</option>
+      <option>Question</option>
+      <option>Suggestion</option>
+      <option>Autre</option>
+    </select>
+
+    <label>
+      <input type="checkbox" name="newsletter">
+      Recevoir les nouveautés du site
+    </label>
+
+    <label for="message">Message</label>
+    <textarea id="message" name="message" placeholder="Écris ton message..." required></textarea>
+
+    <div class="form-actions">
+      <button type="submit">Envoyer</button>
+    </div>
+  </form>
+</section>
+
+</main>
+<footer>
+  <p>Créé par <span id="joncy">Joncy Mafuta</span></p>
+  <p>Site réalisé dans le cadre d’un projet scolaire</p>
+  <p>Copyright © 2025 | Tous droits réservés</p>
+</footer>
+</body>
+</html>
